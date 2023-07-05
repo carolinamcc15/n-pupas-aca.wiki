@@ -1,4 +1,4 @@
-## ### Licencia de Código Abierto
+## Licencia de Código Abierto
 
 El proyecto "N Pupas" se distribuye bajo la licencia GPL-2.0 (GNU General Public License, versión 2.0). Esta es una licencia de código abierto ampliamente reconocida que otorga a los usuarios la libertad de usar, modificar y distribuir el software de forma gratuita.
 
