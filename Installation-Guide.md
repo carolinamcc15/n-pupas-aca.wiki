@@ -10,8 +10,7 @@ Con el objetivo de tener persistencia de datos en nuestra aplicación se debe co
 7. Presionar F5 para ejecutar el contenido de Query Editor.
 8. Repetir los pasos 6 y 7 con [DML.sql]
 
-https://github.com/carolinamcc15/n-pupas-aca/raw/develop/Images/pgadmin.png
-
+![](https://github.com/carolinamcc15/n-pupas-aca/raw/develop/Images/pgadmin.png)
 
 
 Ejemplo de PgAdmin 4
