@@ -1,4 +1,4 @@
-Instalación de base de datos
+# Instalación de base de datos
 Con el objetivo de tener persistencia de datos en nuestra aplicación se debe contar con una base de datos. Para el caso, se utilizará PostgreSQL como gestor de base de datos.
 
 1. Ejecutar PgAdmin e ingresar credenciales de usuario.
@@ -13,14 +13,18 @@ Con el objetivo de tener persistencia de datos en nuestra aplicación se debe co
 ![](https://github.com/carolinamcc15/n-pupas-aca/raw/develop/Images/pgadmin.png)
 
 
-Ejemplo de PgAdmin 4
 
-Instalación de servicio Web
-Modificar el contenido de Server/src/main/resources/application.properties asignando las credenciales para la base de datos. Credenciales a modificar
-Dentro de la carpeta Server/ ejecutar el comando mvn spring-boot:run. Ejemplo de ejecución con Maven
-Instalación de cliente web
-Dentro de la carpeta  Client/n-pupas/ ejecutar el comando npm install.
-Dentro de la misma carpeta ejecutar el comando npm run build.
-Dentro de la misma carpeta ejecutar el comando npm start.
-Puede acceder a la aplicación por medio de un navegador consultando la dirección http://localhost:3000/.
-Ejemplo de ejecución en terminal
+
+# Instalación de servicio Web
+1. Modificar el contenido de _Server/src/main/resources/application.properties_ asignando las credenciales para la base de datos.
+![](https://github.com/carolinamcc15/n-pupas-aca/raw/develop/Images/spring.png)
+
+2. Dentro de la carpeta _Server/_ ejecutar el comando _mvn spring-boot:run_. 
+![](https://github.com/carolinamcc15/n-pupas-aca/raw/develop/Images/maven.png)
+
+# Instalación de cliente web
+1. Dentro de la carpeta _ Client/n-pupas/_ ejecutar el comando _npm install._
+1. Dentro de la misma carpeta ejecutar el comando_ npm run build._
+1. Dentro de la misma carpeta ejecutar el comando _npm start._
+1. Puede acceder a la aplicación por medio de un navegador consultando la dirección _http://localhost:3000/._
+![](https://github.com/carolinamcc15/n-pupas-aca/raw/develop/Images/console.png)
