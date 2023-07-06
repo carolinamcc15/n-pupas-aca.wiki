@@ -1,4 +1,3 @@
-## Tecnologías y prerrequisitos
 La aplicación y sus componentes han sido utilizados y desarrollados en entorno local haciendo uso de las siguientes versiones de tecnologías, en el sistema operativo Windows 11.
 
 ### Base de datos
